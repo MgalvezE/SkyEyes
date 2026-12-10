@@ -6,8 +6,6 @@
   <meta name="description" content="SkyEyes: desarrollo humano, formación y desarrollo organizacional. Entender, comprender y trascender.">
   <meta name="theme-color" content="#123653">
   <title>SkyEyes | Una mirada que abre posibilidades</title>
-
-<img src="logo.svg" alt="SkyEyes" style="height: 80px; width: auto;">
   <link rel="icon" type="image/svg+xml" href="logo.svg">
   <style>
     :root{
@@ -28,7 +26,7 @@
     header{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(220,229,234,.8)}
     .nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
     .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.045em;color:var(--navy);font-size:1.8rem}
-    .brand-mark{width:43px;height:33px;display:block}
+    .brand-mark{width:auto;height:80px;display:block}
     .brand span span{color:var(--sky)}
     .navlinks{display:flex;align-items:center;gap:25px;font-size:.92rem;font-weight:700;color:#43596b}
     .navlinks a:hover{color:var(--sky)}
@@ -105,6 +103,7 @@
       .hero{padding:76px 0}.hero-grid,.manifesto-grid,.contact-box{grid-template-columns:1fr;gap:35px}
       .hero-art{min-height:280px}.orbit{width:280px}.orbit-label{right:-10px}
       .founder-box{padding:28px}
+      .brand-mark{height:60px}
     }
     @media(max-width:600px){
       .wrap{width:min(var(--max),calc(100% - 30px))}
@@ -114,6 +113,7 @@
       .pillars,.service-grid,.audience-grid{grid-template-columns:1fr}
       .pillar,.service-card{padding:24px}
       .founder-box{padding:23px}.contact-panel{padding:22px}
+      .brand-mark{height:50px}
     }
 
     /* SKY EYES — visual refinement: brighter, clearer, more energetic. Content intentionally preserved. */
@@ -129,7 +129,6 @@
     header{background:rgba(255,255,255,.96);box-shadow:0 5px 22px rgba(8,57,112,.06)}
     .brand{color:#082e5d}
     .brand span span{color:#078bd0}
-    .brand-mark{width:48px;height:38px}
     .navlinks{color:#254b6d}
     .navlinks a:hover{color:#ed8618}
     .nav-cta,.btn-primary{background:linear-gradient(110deg,#f39a24,#ffc45a);color:#173653;box-shadow:0 8px 20px rgba(237,134,24,.2)}
@@ -183,13 +182,7 @@
   <header>
     <div class="wrap nav">
       <a class="brand" href="#inicio" aria-label="SkyEyes, inicio">
-        <svg class="brand-mark" viewBox="0 0 180 100" aria-hidden="true">
-          <defs><linearGradient id="brandBlue" x1="0" x2="1"><stop stop-color="#123653"/><stop offset="1" stop-color="#00a9e8"/></linearGradient></defs>
-          <path d="M9 64 Q88 -12 169 64" fill="none" stroke="url(#brandBlue)" stroke-width="10" stroke-linecap="round"/>
-          <path d="M38 70 Q91 30 145 70" fill="none" stroke="#f39a24" stroke-width="6" stroke-linecap="round"/>
-          <circle cx="139" cy="52" r="7" fill="#ffd36a"/>
-        </svg>
-        <span>Sky<span>Eyes</span></span>
+        <img class="brand-mark" src="logo.svg" alt="SkyEyes">
       </a>
       <nav class="navlinks" id="navlinks" aria-label="Navegación principal">
         <a href="#filosofia">Filosofía</a><a href="#servicios">Servicios</a><a href="#personas-organizaciones">A quién acompañamos</a><a href="#fundador">Fundador</a><a href="#contacto">Contacto</a>
@@ -236,7 +229,7 @@
           <h2 class="section-title">Una mirada diferente puede abrir un camino distinto.</h2>
         </div>
         <div>
-          <div class="quote-mark">“</div>
+          <div class="quote-mark">"</div>
           <p class="manifesto-quote">No siempre necesitamos que alguien nos diga qué hacer. A veces necesitamos detenernos, mirar desde otra perspectiva y descubrir lo que antes no alcanzábamos a ver.</p>
           <p class="manifesto-text">SkyEyes nace de la convicción de que el desarrollo comienza cuando ampliamos nuestra mirada. Creemos en el aprendizaje que se convierte en comprensión y en la comprensión que encuentra expresión en la vida cotidiana y en el trabajo.</p>
         </div>
